@@ -1,0 +1,668 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+.navbar {
+    background-color: rgba(51, 51, 51, 0.9);
+    padding-bottom: 10px;
+    padding-top: 25px;
+    height:10vh;
+    width: 100%;
+   
+   
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    justify-content: flex-end;
+}
+
+.nav-list a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    margin-left: 25px;
+    font-size: 16px;
+    
+}
+.nav-list .logo{
+    margin-right: auto;
+}
+
+.nav-list a:hover {
+    color: #ffdd57;
+}
+.nav-list img {
+    height: 40px;
+    margin-right: auto
+  
+}
+
+
+.hero-section {
+    height: 100vh;
+    background-image: url('travel-slider-01.jpg');
+    background-size: cover;
+    background-position: center;
+
+    padding-top: 80px; 
+}
+
+.hero-box {
+    background: rgba(0, 0, 0, 0.5);
+    padding: 50px;
+    max-width: 400px;
+    margin-left: 50px;
+    border: 3px solid rgba(240, 196, 170, 0.87);
+}
+
+.hero-box h1 {
+    font-size: 36px;
+    margin-bottom: 30px;
+    color: white;
+}
+
+.hero-box button {
+    background-color: rgba(240, 196, 170, 0.87);
+    border: none;
+    padding: 10px 20px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+
+.about-section {
+
+    padding: 80px ;
+    background-color: #2b2b2b;
+    
+}
+.saai{
+    margin-left: 50%;
+    margin-bottom: auto;
+    margin-top: -300px;
+    
+}
+.hero h1,
+.hero p,
+.hero h4,
+.hero button {
+    position: relative;
+    top:200px;
+}
+
+.about-section h1 {
+    font-size: 40px;
+    color: rgba(240, 196, 170, 0.87);
+}
+
+.about-section p,
+.about-section h4 {
+    font-size: 16px;
+    color: #555;
+    width: 500px;
+}
+
+.about-section button {
+    background-color: rgba(240, 196, 170, 0.87);
+    border: 5px;
+    padding: 10px 20px;
+    font-size: 14px;
+    cursor: pointer;
+}
+.features-section {
+    display: flex;
+    height: 100vh;
+    
+}
+
+.features {
+    background-color: #222;
+    color: #fff;
+    padding: 50px;
+}
+
+.features h1 {
+    color: rgba(240, 196, 170, 0.87);
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.features p {
+    color: #ccc;
+    margin-bottom: 40px;
+}
+
+.feature-item {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 80px;
+}
+
+.feature-item .icon {
+    
+    font-size: 24px;
+    color: rgba(240, 196, 170, 0.87);
+    margin-right: 15px;
+}
+
+.shamli {
+    
+    background-color: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.shamli img {
+    width: 800px;
+    height: auto;
+    
+}
+.features-row {
+    display: flex;
+    margin-top: 20px;
+}
+
+.features-col {
+    padding: 15px;
+    border-radius: 10px;
+}
+.features-row i {
+    font-size: 30px; 
+    color: rgba(240, 196, 170, 0.87);
+    margin-bottom: 10px; 
+}
+
+.services-section h2 {
+    font-size: 32px;
+    color: rgba(240, 196, 170, 0.87);
+    margin-bottom: 10px;
+}
+.services-section p {
+    margin-top: 10px;
+    padding: 0 300px
+
+}
+
+.services-section {
+    background-color: #2b2b2b; 
+    text-align: center;
+    padding: 50px 20px;
+    color: #fff;
+}
+
+.services-section h2 {
+    font-size: 32px;
+    color: rgba(240, 196, 170, 0.87);
+    margin-bottom: 15px;
+}
+
+.services-image {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    padding: 20px;
+    background-color: #2b2b2b; 
+}
+
+
+.service-card {
+    background: #1f1f1f; 
+    color: white;
+    
+    
+    text-align: center;
+    width: 250px;
+}
+
+
+.service-card img {
+    width: 100%;
+    height: 350px; 
+    object-fit: cover;
+    display: block;
+}
+
+.service-card h3 {
+    margin: 15px 0 5px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.service-card p {
+    margin: 0 0 15px;
+    font-size: 14px;
+    color: #ccc;
+}
+.service-card h3,
+.service-card p {
+    
+    padding: 5px;
+    border-radius: 4px;
+    display: inline-block;
+}
+.quotation-section {
+    background-color: black;
+    padding: 50px;
+    display: flex; 
+    justify-content: center; 
+   
+}
+
+.quotation-section .quote {
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+    margin: 10px;
+}
+
+.quotation-section button {
+    background-color:rgba(240, 196, 170, 0.87);
+    color: white;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: bold;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.project-section h2 {
+    font-size: 32px;
+    color: rgba(240, 196, 170, 0.87);
+    margin-bottom: 10px;
+    
+}
+.project-section p {
+    margin-top: 10px;
+    padding: 0 300px;
+    line-height: 1.5;
+
+}
+
+.project-section {
+    background-color: #2b2b2b; 
+    text-align: center;
+    padding: 50px 20px;
+    color: #fff;
+}
+
+
+.project-image {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 10px;
+    background-color: #2b2b2b;
+}
+
+.project-card {
+    text-align: center;
+    color: white;
+}
+
+.project-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    cursor: pointer;
+}
+.project-card img:hover {
+    transform: scale(1.10);
+    filter: brightness(20%);
+}
+    
+.stats-section {
+    display: flex;
+    justify-content: center;  
+    align-items: center;                     
+    background-color: #2c2c2c; 
+    padding: 15px 0;           
+    flex-wrap: nowwrap;
+    overflow-x: hidden;  
+             
+}
+
+.stat-box {
+    flex: 1 1 25%;       
+    text-align: center;
+    color: #f2b285;
+    min-width: 50px; 
+    display: flex;    
+    flex-direction: column; 
+    align-items: center;    
+    justify-content: center;
+    white-space: nowrap;
+}
+
+.stat-box h2 {
+    font-size: 28px;
+    margin: 0 10px;
+}
+
+.stat-box p {
+    font-size: 14px;
+    margin: 0 10px;
+}
+
+.beautiful {
+    background-image: url('fitness-about-bg.jpg'); 
+    background-size: cover;
+    background-position: 60%;
+    width:100%;
+    height: 80vh;
+}
+
+
+.text {
+  background-color:#1F1F1F;
+    width: 600px;
+    height: 80vh;
+    margin-left: 130px;
+}
+.text h1{
+  color:#A37F5F;
+    padding-top: 50px;
+    font-weight: 50;
+    font-size: 40px;
+    margin-left: 20%;
+}
+.text h4{
+  padding-top: 0px;
+    color: #6D7068;
+    font-size: 20px;
+    font-weight: 100;
+    margin-left: 20%;
+}
+.text p{
+  color: #6D7068;
+    padding-top: 0px;
+    font-size: 15px;
+    font-weight: 100px;
+    letter-spacing: 0.4mm;
+    margin-left: 20%;
+    margin-right: 20%;
+}
+.btn{
+  border: 6px solid #A37F5F;
+    background: #A37F5F;
+      border-radius: 5px;
+      padding: 10px;
+      margin-left: 30%;  
+}
+.client {
+     background-color: #2b2b2b; 
+    text-align: center;
+    padding: 10px 70px;
+    color: #fff;
+    
+}
+.client h2{
+    color:#A37F5F;
+    font-weight: 50;
+    font-size: 40px;
+}
+.cli {
+    margin-left: 20%;
+    margin-right: 20%;
+   letter-spacing: 0.1mm;
+   line-height: 1.5;
+    font-size: 15px;
+}
+.clientimages {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    padding: 20px;
+    background-color: #2b2b2b;
+}
+
+.client-card {
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.client-card img {
+    width: 100%;
+    height: 200px; 
+    object-fit: contain; 
+  
+}
+.home {
+    background-image: url('hero-bg4.jpg'); 
+    background-size: cover;
+    background-position: 80%;
+    width:100%;
+    height: 90vh;
+    
+}
+.light{
+    margin-left: 130px;
+    padding-top: 200px;
+    
+}
+.light h1{
+    font-size: 40px;
+
+}
+.home button{
+    color: white;
+    background: black;
+      border-radius: 30px;
+      padding: 20px;
+      
+}  
+.blog {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #2c2c2c; 
+}
+
+.blog h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+    color: white;
+}
+
+.blog .bl {
+    max-width: 800px;
+    margin: 0 auto 30px;
+    font-size: 16px;
+    color: #bbb;
+}
+
+.blogimage {
+    display: flex;
+    justify-content: center;
+    gap: 20px; 
+    flex-wrap: nowrap; 
+}
+
+.blogcard {
+    background-color: #2c2c2c;
+   
+    text-align: left;
+    color: grey;
+    font-size: 15px;
+    flex: 1;
+    max-width: 350px;
+}
+
+.blogcard img {
+    width: 100%;  
+    height: 250px; 
+    object-fit: cover; 
+    
+   
+    
+}
+.blogcard h3{
+    color:#A37F5F;
+    font-size: 15px;
+
+}
+.blog h2{
+    color:#A37F5F;
+    font-size: 35px;
+
+}
+    
+.contact {
+    background: #2b2b2b;
+    text-align: center;
+    padding: 50px 20px;
+    color: #d4a373;
+}
+
+.contact h2 {
+    font-size: 28px;
+    margin-bottom: 30px;
+    color: #d4a373;
+}
+
+.contactinfo {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+
+.infobox {
+    color: #ccc;
+    max-width: 250px;
+}
+
+.infobox i {
+    font-size: 40px;
+    color: #d4a373;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.contactform {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: flex-start;
+    
+}
+
+.formleft, .formright {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.formleft input, 
+.formright textarea {
+    width: 350px;
+    padding: 15px;
+    border: none;
+    outline: none;
+}
+
+.formright textarea {
+    height: 80px;
+    resize: none;
+}
+
+.formright button {
+    align-self: flex-end;
+    padding: 10px 20px;
+    background: #c9a46a;
+    color: #fff;
+    cursor: pointer;
+    border-radius: 4px;
+    border: none;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.formright button:hover {
+    background: #a88754;
+}
+
+.foot {
+    background: #222;
+    color: #999;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 50px;
+    flex-wrap: wrap;
+}
+
+.footleft {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.footlogo {
+    width: 150px;
+    height: auto;
+}
+
+.footleft .brand {
+    font-size: 20px;
+    font-weight: bold;
+    color: #fff;
+}
+
+.footcenter p {
+    margin: 0;
+    font-size: 14px;
+    color: #aaa;
+}
+
+.footcenter a {
+    color: #d4a373;
+    text-decoration: none;
+}
+
+
+.footright i {
+    margin: 0 8px;
+    color: #a88754; 
+    font-size: 20px;
+   
+    cursor: pointer;
+}
+
+.footright i:hover {
+    color: #fff;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
